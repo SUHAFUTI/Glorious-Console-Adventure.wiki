@@ -1,0 +1,1 @@
+Valid characters and codes. Source: https://msdn.microsoft.com/en-us/library/4z4t9ed1(v=vs.80).aspx
