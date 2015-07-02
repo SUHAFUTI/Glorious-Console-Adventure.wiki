@@ -1,0 +1,1 @@
+[worklog](https://github.com/SUHAFUTI/Glorious-Console-Adventure/wiki/Worklog)
