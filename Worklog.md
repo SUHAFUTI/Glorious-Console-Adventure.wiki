@@ -1,5 +1,7 @@
+##Teleporter##
 **EvilDonkey:** I am going to create a teleporter. I have added coin and teleport sounds.
 
+## Map traversing ##
 **UberEpicDonkey/Imran:** We are working on mapgeneration and movement in the feature-MoveToNextMapTakeOne.
 Progress so far is that it's possible to move North and south. There were issues with coins and TPs rerendering and blocks not being cleared in the map array, those are fixed now. 
 
@@ -13,3 +15,4 @@ There is a global MapDictionary containing all generated maps with Guid as key. 
 
 **Imran:** Going to work on generating proper exits, for N,S,E,W directions. Will fix issue with exits/entries to new maps being blocked.
  
+**UberEpicDonkey:** Fixed the rest of the map traversing. Still needs some polish with boxing in etc. unless we want blind exits? Removed up and down, since they are basically north and south?
