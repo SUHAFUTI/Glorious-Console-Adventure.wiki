@@ -4,10 +4,10 @@
 Progress so far is that it's possible to move North and south. There were issues with coins and TPs rerendering and blocks not being cleared in the map array, those are fixed now. 
 
 The map needed a little refactoring: 
-*rendering is moved to theCartographer. 
-*Map has an adjacentMap Dictionary with Guids to all adjacent maps, with Direction(N,S,E,W,U,D) as key. 
-*MakeCaverns call is moved to constructor so it's only generated upon map creation.
-*PopulateWithBlocks call is now a List<Block> that can be passed to the constructor, so the blocks are only placed once.
+* rendering is moved to theCartographer. 
+* Map has an adjacentMap Dictionary with Guids to all adjacent maps, with Direction(N,S,E,W,U,D) as key. 
+* MakeCaverns call is moved to constructor so it's only generated upon map creation.
+* PopulateWithBlocks call is now a List<Block> that can be passed to the constructor, so the blocks are only placed once.
 
 There is a global MapDictionary containing all generated maps with Guid as key. The problem is getting a full game map will be hard this way, but it works for now.
 
