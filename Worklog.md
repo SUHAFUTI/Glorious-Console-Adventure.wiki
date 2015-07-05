@@ -16,3 +16,5 @@ There is a global MapDictionary containing all generated maps with Guid as key. 
 **Imran:** Going to work on generating proper exits, for N,S,E,W directions. Will fix issue with exits/entries to new maps being blocked.
  
 **UberEpicDonkey:** Fixed the rest of the map traversing. Still needs some polish with boxing in etc. unless we want blind exits? Removed up and down, since they are basically north and south?
+
+**Imran:** Fixed cloneExit bug, was cloning the wrong row. Clone exit now excavates the exit row or column until clear. Fixed another bug where blocked tiles at x == 0 or y == 0 worked as an exit. Changed GetAdjacentWalls, to GetAdjacentBlocks so we can use it to see if an exit actually is an exit or just a tiny pocket.
