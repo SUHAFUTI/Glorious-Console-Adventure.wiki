@@ -19,7 +19,7 @@ There is a global MapDictionary containing all generated maps with Guid as key. 
 
 **Imran:** Fixed cloneExit bug, was cloning the wrong row. Clone exit now excavates the exit row or column until clear. Fixed another bug where blocked tiles at x == 0 or y == 0 worked as an exit. Changed GetAdjacentWalls, to GetAdjacentBlocks so we can use it to see if an exit actually is an exit or just a tiny pocket.
 
-**UberEpicDonkey:** First version of world map grid is in place and did a major refactoring on the whole map and maphandling thing. Bugs on random stuff not showing up anymore. But overall better state than before, I think.
+**UberEpicDonkey:** First version of world map grid is in place and did a major refactoring on the whole map and maphandling thing. ~~Bugs on random stuff not showing up anymore.~~ But overall better state than before, I think.
 
 ##Colors
 **Imran:** Was bored and made TheArtist in an attempt to gather all color related stuff one place.
